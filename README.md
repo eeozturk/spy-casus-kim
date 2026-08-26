@@ -10,6 +10,14 @@ At the beginning of each round, players receive a shared keyword while one playe
 
 ## Key Features
 
+## Screenshots
+
+<p align="center">
+  <img src="home.jpeg" width="220" />
+  <img src="game.jpeg" width="220" />
+  <img src="result.jpeg" width="220" />
+</p>
+
 - Designed for local multiplayer groups
 - Multiple game categories
 - 250+ words
@@ -34,3 +42,5 @@ The application was developed using an AI-assisted workflow, with a focus on rap
 ## App Store
 
 ✅ Published on the Apple App Store
+
+[View Spy – Casus Kim? on the App Store](https://apps.apple.com/tr/app/spy-casus-kim/id6763266037?l=tr)
